@@ -1,2 +1,3 @@
-include("./scripts/hellmouth.lua");
-include("./scripts/check.lua");
+include("scripts/hellmouth.lua");
+include("scripts/check.lua");
+include("scripts/doublefist.lua");
