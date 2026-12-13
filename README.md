@@ -1,4 +1,4 @@
-# Experimental (In progress) Binding of Isaac mod introducing 2 items (more to come) based on the game Drunken Goddess Reflux.
+# Experimental (In progress) Binding of Isaac mod introducing 3 items (more to come) based on the game Drunken Goddess Reflux.
 
 ### THIS MOD IS DEVELOPED WITH AS LITTLE USE OF AI AS POSSIBLE, DOESN'T MEAN THERE WON'T BE ANY
 ### I WILL NEVER USE AI FOR ANY TEXTURES!!! THEY ARE EITHER HAND DRAWN OR MODIFIED TEXTURES FROM THE DIGITAL ARTBOOK THAT I PAID FOR
