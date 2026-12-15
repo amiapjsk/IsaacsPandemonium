@@ -2,4 +2,5 @@
     <passive id="1" name="Hellmouth" gfx="hellmouth.png" description="To love and fate." quality="1" cache="range"/>
     <active id="2" name="Check" gfx="check.png" description="Burn." quality="0" maxcharges="2" chargetype="normal"/>
     <active id="3" name="Double Fist" gfx="doublefist.png" description="Someone's greedy." quality="2" maxcharges="3" chargetype="normal"/>
+    <active id="4" name="Bells of Confusion" gfx="bells.png" description="I'm starting to feel strange..." quality="2" maxcharges="2" chargetype="normal"/>
 </items>
